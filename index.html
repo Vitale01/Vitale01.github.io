@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mirko Vitale — Cybersecurity Engineer &amp; Software Developer</title>
+  <meta name="description" content="Portfolio di Mirko Vitale: Laureato magistrale in Cybersecurity (110 e lode), Network Security Engineer e sviluppatore iOS/Software (AGVPE, Morpis, Bado)." />
+  <meta property="og:title" content="Mirko Vitale — Cybersecurity Engineer &amp; Software Developer" />
+  <meta property="og:description" content="Network Security, OT &amp; Critical Infrastructure, Attack Graphs (MITRE ATT&amp;CK) e sviluppo app iOS privacy-first (Morpis, Bado)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vitale01.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Salta al contenuto</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Mirko Vitale Home">
+        <span class="brand-mark">MV</span>
+        <span class="brand-text">Mirko Vitale</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="nav.about">Profilo</a>
+        <a href="#projects" data-i18n="nav.projects">Progetti</a>
+        <a href="#experience" data-i18n="nav.experience">Esperienza</a>
+        <a href="#education" data-i18n="nav.education">Formazione</a>
+        <a href="#skills" data-i18n="nav.skills">Competenze</a>
+        <a href="#contact" data-i18n="nav.contact">Contatti</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="it">IT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambia tema" title="Cambia tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#cv-download" class="btn btn-primary btn-sm nav-cv-cta" data-i18n="nav.cv">Scarica CV</a>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#about" data-i18n="nav.about">Profilo</a>
+      <a href="#projects" data-i18n="nav.projects">Progetti</a>
+      <a href="#experience" data-i18n="nav.experience">Esperienza</a>
+      <a href="#education" data-i18n="nav.education">Formazione</a>
+      <a href="#skills" data-i18n="nav.skills">Competenze</a>
+      <a href="#contact" data-i18n="nav.contact">Contatti</a>
+      <a href="#cv-download" class="btn btn-primary btn-sm" data-i18n="nav.cv">Scarica CV</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">MSc Cybersecurity (110/110 e lode) · Network &amp; OT Security</span>
+          </div>
+
+          <h1 class="hero-title">Mirko Vitale</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Laureato magistrale in Cybersecurity con esperienza professionale nella sicurezza di rete (firewall policy, controllo accessi ed email security). Appassionato di sicurezza OT, protezione delle infrastrutture critiche, modellazione di attack graph con MITRE ATT&amp;CK e sviluppo di applicazioni iOS privacy-first.
+          </p>
+
+          <div class="hero-cta">
+            <a href="cv/Mirko-Vitale-CV-IT.pdf" download class="btn btn-primary" id="hero-cv-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero.ctaCvIt">Scarica CV (IT)</span>
+            </a>
+            <a href="cv/Mirko-Vitale-CV-EN.pdf" download class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="hero.ctaCvEn">Download CV (EN)</span>
+            </a>
+            <a href="https://github.com/Vitale01" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/mirko-vitale-a16718292/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">110<small>/110L</small></span>
+              <span class="metric-label" data-i18n="hero.metric1">Laurea Magistrale Cybersecurity</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">Network</span>
+              <span class="metric-label" data-i18n="hero.metric2">Cisco FTD/FMC &amp; Proofpoint</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">3+</span>
+              <span class="metric-label" data-i18n="hero.metric3">Progetti Security &amp; iOS</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="terminal-card" aria-label="Technical Profile Card">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="terminal-title">mirko@vitale01:~</span>
+          </div>
+          <div class="terminal-body">
+            <div class="term-line"><span class="prompt">$</span> cat profile.json</div>
+            <pre class="term-json">{
+  <span class="key">"name"</span>: <span class="str">"Mirko Vitale"</span>,
+  <span class="key">"focus"</span>: [
+    <span class="str">"OT &amp; Critical Infrastructure"</span>,
+    <span class="str">"Network Security"</span>,
+    <span class="str">"Attack Graphs / MITRE ATT&amp;CK"</span>,
+    <span class="str">"Privacy-First iOS Apps"</span>
+  ],
+  <span class="key">"core_languages"</span>: [<span class="str">"Python"</span>, <span class="str">"Java"</span>, <span class="str">"C"</span>],
+  <span class="key">"security_stack"</span>: [
+    <span class="str">"Cisco FTD &amp; FMC"</span>,
+    <span class="str">"Proofpoint Antispam"</span>,
+    <span class="str">"CVE / NVD"</span>, <span class="str">"Neo4j"</span>
+  ],
+  <span class="key">"languages"</span>: { <span class="key">"IT"</span>: <span class="str">"Native"</span>, <span class="key">"EN"</span>: <span class="str">"B2"</span> }
+}</pre>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="about.kicker">Chi sono</span>
+          <h2 class="section-title" data-i18n="about.title">Profilo Professionale</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-main">
+            <p data-i18n="about.p1">
+              Sono un laureato magistrale in <strong>Cybersecurity (110/110 e lode)</strong> presso l'Università degli Studi di Salerno, con esperienza pratica nel settore della <strong>Network Security</strong> maturata in <em>Communication Valley Reply</em> a Milano.
+            </p>
+            <p data-i18n="about.p2">
+              Durante la mia esperienza lavorativa mi sono occupato di gestione policy firewall e controllo accessi con <strong>Cisco FTD e Cisco FMC</strong>, amministrazione della sicurezza e-mail tramite <strong>Proofpoint Antispam</strong>, troubleshooting avanzato tramite CLI e analisi log, e gestione di flussi Incident/Problem/Service Request.
+            </p>
+            <p data-i18n="about.p3">
+              Parallelamente alla sicurezza informatica, progetto e sviluppo applicazioni iOS e sistemi software orientati alla privacy e all'affidabilità — tra cui <strong>Morpis</strong> e <strong>Bado</strong> — unendo rigore ingegneristico, crittografia applicata ed esperienza utente curata.
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="card info-card">
+              <h3 data-i18n="about.softTitle">Competenze Trasversali</h3>
+              <ul class="clean-list">
+                <li data-i18n="about.soft1"><strong>Lavoro di squadra e leadership:</strong> maturati in progetti universitari complessi, anche in ruoli di coordinamento.</li>
+                <li data-i18n="about.soft2"><strong>Problem solving &amp; Time management:</strong> consolidati sotto scadenze serrate e analisi di alert critici.</li>
+              </ul>
+            </div>
+
+            <div class="card info-card">
+              <h3 data-i18n="about.interestsTitle">Interessi</h3>
+              <p class="muted" data-i18n="about.interestsText">
+                Modding hardware PC (portatili e fissi, fin dall'infanzia), progettazione e stampa 3D, auto e moto, palestra.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="projects.kicker">Lavori in evidenza</span>
+          <h2 class="section-title" data-i18n="projects.title">Progetti Principali</h2>
+          <p class="section-desc" data-i18n="projects.desc">
+            Dalla ricerca accademica sulla prioritizzazione delle vulnerabilità tramite Attack Graph fino ad applicazioni iOS complete pubblicate e documentate su GitHub.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <!-- AGVPE -->
+          <article class="card project-card project-featured">
+            <div class="project-top">
+              <div class="project-icon icon-cyber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <circle cx="12" cy="11" r="2.5"></circle>
+                </svg>
+              </div>
+              <span class="tag tag-accent" data-i18n="proj.agvpe.tag">Tesi Magistrale · Cybersecurity</span>
+            </div>
+            <h3>AGVPE — Attack Graph-Augmented Vulnerability Prioritization Engine</h3>
+            <p data-i18n="proj.agvpe.desc">
+              Motore di prioritizzazione delle vulnerabilità che integra dati CVE/NVD e tecniche MITRE ATT&amp;CK all'interno di attack graph su Neo4j, valutando i percorsi di compromissione reali anziché il solo punteggio CVSS isolato.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="proj.agvpe.h1">Modellazione di percorsi di attacco multi-step con astrazioni comportamentali dell'avversario.</li>
+              <li data-i18n="proj.agvpe.h2">Stack: Python, Django, Neo4j (Graph Data Science), Cytoscape.js, Webpack.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Python</span><span>Django</span><span>Neo4j</span><span>MITRE ATT&amp;CK</span><span>CVE / NVD</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Vitale01/Attack-Graph-Augmented-Vulnerability-Prioritization-Engine" target="_blank" rel="noopener noreferrer" class="link-pill">
+                <span data-i18n="proj.viewRepo">Repository GitHub</span> &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- MORPIS -->
+          <article class="card project-card project-featured">
+            <div class="project-top">
+              <img src="assets/morpis-logo.jpg" alt="Logo app Morpis" class="project-logo-img" width="48" height="48" />
+              <span class="tag tag-emerald" data-i18n="proj.morpis.tag">App Store · iOS &amp; Watch</span>
+            </div>
+            <h3>Morpis — Workout, Nutrition &amp; Readiness</h3>
+            <p data-i18n="proj.morpis.desc">
+              Applicazione iOS e Apple Watch dedicata al tracciamento di allenamenti, nutrizione e recupero fisico, progettata con architettura rigorosamente Privacy-First senza server centrali di terze parti.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="proj.morpis.h1">Integrazione Apple HealthKit &amp; Apple Watch (HR, RHR, HRV, sonno) per il calcolo del punteggio giornaliero di Readiness.</li>
+              <li data-i18n="proj.morpis.h2">Sicurezza avanzata: crittografia AES-GCM 256-bit, Apple Keychain, Secure Enclave e sync su iCloud privato (CloudKit) + StoreKit 2.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>iOS</span><span>CloudKit</span><span>HealthKit</span><span>AES-GCM 256</span><span>StoreKit 2</span>
+            </div>
+            <div class="project-links">
+              <a href="https://apps.apple.com/it/app/morpis/id6802471794" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-store">
+                App Store &rarr;
+              </a>
+              <a href="https://vitale01.github.io/morpis-support/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                <span data-i18n="proj.morpis.site">Supporto</span>
+              </a>
+              <a href="https://github.com/Vitale01/morpis-support" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-muted">
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- BADO -->
+          <article class="card project-card project-featured">
+            <div class="project-top">
+              <img src="assets/bado-logo.png" alt="Logo app Bado" class="project-logo-img" width="48" height="48" />
+              <span class="tag tag-blue" data-i18n="proj.bado.tag">App Store · iOS Companion</span>
+            </div>
+            <h3>Bado — Smart Vehicle &amp; Garage Companion</h3>
+            <p data-i18n="proj.bado.desc">
+              Assistente intelligente per la gestione dei veicoli su iOS: scadenze automatiche per bollo, revisione e assicurazione, scansione OCR dei documenti su dispositivo e AI Garage Copilot conversazionale.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="proj.bado.h1">Scansione OCR on-device (fotocamera/PDF), registro manutenzione &amp; rifornimenti e ricerca officine vicine.</li>
+              <li data-i18n="proj.bado.h2">Architettura Local-First con sincronizzazione iCloud privata e piano Bado PRO (export PDF report).</li>
+            </ul>
+            <div class="tech-pills">
+              <span>iOS</span><span>On-Device OCR</span><span>AI Copilot</span><span>iCloud Sync</span><span>Local-First</span>
+            </div>
+            <div class="project-links">
+              <a href="https://apps.apple.com/it/app/bado/id6820117978" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-store">
+                App Store &rarr;
+              </a>
+              <a href="https://vitale01.github.io/Bado/" target="_blank" rel="noopener noreferrer" class="link-pill">
+                <span data-i18n="proj.bado.site">Pagina App</span>
+              </a>
+              <a href="https://github.com/Vitale01/Bado" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-muted">
+                GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- ANIMATED APP SHOWCASE -->
+        <div class="app-showcase-block">
+          <div class="subsection-header">
+            <div>
+              <h3 data-i18n="showcase.title">Anteprima Live delle App iOS</h3>
+              <p class="muted" data-i18n="showcase.subtitle">Scorri gli screenshot reali di Morpis e Bado oppure clicca un'immagine per ingrandirla.</p>
+            </div>
+          </div>
+
+          <div class="showcase-grid">
+            <!-- Morpis Reel -->
+            <div class="card showcase-card showcase-morpis" data-carousel="morpis">
+              <div class="showcase-header">
+                <div class="showcase-app-id">
+                  <img src="assets/morpis-logo.jpg" alt="Morpis icon" width="40" height="40" class="showcase-icon" />
+                  <div>
+                    <h4>Morpis</h4>
+                    <span class="muted" data-i18n="showcase.morpisSub">Workout · Recovery · Nutrition</span>
+                  </div>
+                </div>
+                <a href="https://apps.apple.com/it/app/morpis/id6802471794" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-store">App Store &rarr;</a>
+              </div>
+
+              <div class="phone-stage" aria-live="polite">
+                <div class="phone-slides">
+                  <img src="assets/morpis/screen-1.jpg" alt="Morpis Workout screen" class="phone-slide active" loading="lazy" />
+                  <img src="assets/morpis/screen-2.jpg" alt="Morpis Active Workout muscles view" class="phone-slide" loading="lazy" />
+                  <img src="assets/morpis/screen-3.jpg" alt="Morpis Recovery and Readiness view" class="phone-slide" loading="lazy" />
+                  <img src="assets/morpis/screen-4.jpg" alt="Morpis Progress analytics view" class="phone-slide" loading="lazy" />
+                  <img src="assets/morpis/screen-5.jpg" alt="Morpis Nutrition view" class="phone-slide" loading="lazy" />
+                </div>
+                <button type="button" class="stage-arrow prev" aria-label="Previous screenshot">&lsaquo;</button>
+                <button type="button" class="stage-arrow next" aria-label="Next screenshot">&rsaquo;</button>
+              </div>
+
+              <div class="stage-controls">
+                <div class="stage-dots" role="tablist" aria-label="Morpis screenshots">
+                  <button type="button" class="dot active" data-index="0" aria-label="Slide 1"></button>
+                  <button type="button" class="dot" data-index="1" aria-label="Slide 2"></button>
+                  <button type="button" class="dot" data-index="2" aria-label="Slide 3"></button>
+                  <button type="button" class="dot" data-index="3" aria-label="Slide 4"></button>
+                  <button type="button" class="dot" data-index="4" aria-label="Slide 5"></button>
+                </div>
+                <span class="stage-counter">1 / 5</span>
+              </div>
+            </div>
+
+            <!-- Bado Reel -->
+            <div class="card showcase-card showcase-bado" data-carousel="bado">
+              <div class="showcase-header">
+                <div class="showcase-app-id">
+                  <img src="assets/bado-logo.png" alt="Bado icon" width="40" height="40" class="showcase-icon" />
+                  <div>
+                    <h4>Bado</h4>
+                    <span class="muted" data-i18n="showcase.badoSub">Smart Garage · OCR · AI Copilot</span>
+                  </div>
+                </div>
+                <a href="https://apps.apple.com/it/app/bado/id6820117978" target="_blank" rel="noopener noreferrer" class="link-pill link-pill-store">App Store &rarr;</a>
+              </div>
+
+              <div class="phone-stage" aria-live="polite">
+                <div class="phone-slides">
+                  <img src="assets/bado/screen-1.jpg" alt="Bado My Garage screen" class="phone-slide active" loading="lazy" />
+                  <img src="assets/bado/screen-2.jpg" alt="Bado Vehicle overview screen" class="phone-slide" loading="lazy" />
+                  <img src="assets/bado/screen-3.jpg" alt="Bado Care & Technical Maintenance tools" class="phone-slide" loading="lazy" />
+                  <img src="assets/bado/screen-4.jpg" alt="Bado Documents and OCR scanning" class="phone-slide" loading="lazy" />
+                  <img src="assets/bado/screen-5.jpg" alt="Bado AI Assistant screen" class="phone-slide" loading="lazy" />
+                </div>
+                <button type="button" class="stage-arrow prev" aria-label="Previous screenshot">&lsaquo;</button>
+                <button type="button" class="stage-arrow next" aria-label="Next screenshot">&rsaquo;</button>
+              </div>
+
+              <div class="stage-controls">
+                <div class="stage-dots" role="tablist" aria-label="Bado screenshots">
+                  <button type="button" class="dot active" data-index="0" aria-label="Slide 1"></button>
+                  <button type="button" class="dot" data-index="1" aria-label="Slide 2"></button>
+                  <button type="button" class="dot" data-index="2" aria-label="Slide 3"></button>
+                  <button type="button" class="dot" data-index="3" aria-label="Slide 4"></button>
+                  <button type="button" class="dot" data-index="4" aria-label="Slide 5"></button>
+                </div>
+                <span class="stage-counter">1 / 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ACADEMIC PROJECTS -->
+        <div class="subsection-header">
+          <h3 data-i18n="projects.academicTitle">Altri Progetti Accademici &amp; Security</h3>
+          <div class="filter-group" role="group" aria-label="Filtra progetti">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter.all">Tutti</button>
+            <button type="button" class="filter-btn" data-filter="security" data-i18n="filter.security">Security &amp; IoT</button>
+            <button type="button" class="filter-btn" data-filter="software" data-i18n="filter.software">Software &amp; Data</button>
+          </div>
+        </div>
+
+        <div class="academic-grid" id="academic-grid">
+          <article class="card academic-card" data-category="security">
+            <div class="academic-head">
+              <h4>CTF Heap1 Challenge</h4>
+              <span class="badge-mini">Secure Programming</span>
+            </div>
+            <p data-i18n="proj.heap.desc">Analisi ed exploitation di vulnerabilità legate alla gestione della memoria heap svolta durante il corso di Programmazione Sicura.</p>
+          </article>
+
+          <article class="card academic-card" data-category="security">
+            <div class="academic-head">
+              <h4>Blockchain-ESP32</h4>
+              <span class="badge-mini">IoT · Security</span>
+            </div>
+            <p data-i18n="proj.esp32.desc">Sistema di controllo degli accessi su microcontrollore ESP32 basato su meccanismi di verifica decentralizzata tramite blockchain.</p>
+          </article>
+
+          <article class="card academic-card" data-category="software">
+            <div class="academic-head">
+              <h4>CrimeMiner</h4>
+              <span class="badge-mini" data-i18n="proj.crimeminer.tag">Tesi Triennale · Privato</span>
+            </div>
+            <p data-i18n="proj.crimeminer.desc">Strumento di eJustice (repository privato) basato su Social Network Analysis per l'analisi dei dati di intercettazioni ambientali a supporto dei magistrati.</p>
+          </article>
+
+          <article class="card academic-card" data-category="software">
+            <div class="academic-head">
+              <h4>FlightProject</h4>
+              <span class="badge-mini">MongoDB · Python</span>
+            </div>
+            <p data-i18n="proj.flight.desc">Applicazione web per la gestione e l'interrogazione di dataset aeronautici con database NoSQL MongoDB (Progetto Basi di Dati II).</p>
+            <a href="https://github.com/Vitale01/flightproject" target="_blank" rel="noopener noreferrer" class="text-link">GitHub &rarr;</a>
+          </article>
+
+          <article class="card academic-card" data-category="software">
+            <div class="academic-head">
+              <h4>GreenLeaf</h4>
+              <span class="badge-mini">Web / App</span>
+            </div>
+            <p data-i18n="proj.greenleaf.desc">Applicazione dedicata all'adozione, al monitoraggio e alla gestione collaborativa di alberi e aree verdi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="exp.kicker">Percorso lavorativo</span>
+          <h2 class="section-title" data-i18n="exp.title">Esperienze Professionali</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <div>
+                  <h3>Network Security</h3>
+                  <p class="company">Communication Valley Reply · <span data-i18n="exp.milan">Milano, Italia</span></p>
+                </div>
+                <span class="date-badge">01/2026 – 11/2026</span>
+              </div>
+              <ul class="clean-list">
+                <li data-i18n="exp.reply1">Gestione della sicurezza di rete, delle policy firewall e dei controlli di accesso con <strong>Cisco FTD</strong> e <strong>Cisco FMC</strong>.</li>
+                <li data-i18n="exp.reply2">Amministrazione della sicurezza e-mail e mitigazione delle minacce con <strong>Proofpoint Antispam</strong>.</li>
+                <li data-i18n="exp.reply3">Analisi e risoluzione di alert tecnici per ridurre i tempi di fermo e garantire la continuità dei sistemi.</li>
+                <li data-i18n="exp.reply4">Troubleshooting avanzato e diagnostica dei sistemi tramite comandi CLI e analisi approfondita dei log.</li>
+                <li data-i18n="exp.reply5">Gestione end-to-end di workflow Incident, Problem e Service Request su <strong>ServiceNow</strong>, <strong>Jira</strong> e <strong>HDA</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <div>
+                  <h3 data-i18n="exp.tutorTitle">Tutor Privato — Java &amp; MySQL</h3>
+                  <p class="company" data-i18n="exp.tutorOrg">Attività indipendente</p>
+                </div>
+                <span class="date-badge">09/2023 – 06/2024</span>
+              </div>
+              <ul class="clean-list">
+                <li data-i18n="exp.tutor1">Lezioni di programmazione in Java e progettazione di basi di dati MySQL per studenti delle scuole superiori.</li>
+                <li data-i18n="exp.tutor2">Supporto metodologico nella preparazione di esami tecnici e presentazioni orali.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="edu.kicker">Formazione accademica</span>
+          <h2 class="section-title" data-i18n="edu.title">Istruzione e Titoli</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <div>
+                  <h3 data-i18n="edu.mscTitle">Laurea Magistrale in Cybersecurity</h3>
+                  <p class="company" data-i18n="edu.unisa">Università degli Studi di Salerno, Italia</p>
+                </div>
+                <div class="badge-stack">
+                  <span class="date-badge">11/2023 – 02/2026</span>
+                  <span class="grade-badge" data-i18n="edu.mscGrade">110/110 e lode</span>
+                </div>
+              </div>
+              <p class="thesis-line">
+                <strong data-i18n="edu.thesisLabel">Tesi:</strong>
+                <em>Modeling and Generation of Cyber Attack Path Using Attack Graphs and Adversary Behavior Abstractions</em>
+              </p>
+              <div class="course-chips">
+                <span data-i18n="edu.c1">Cybersecurity &amp; Infrastrutture Critiche</span>
+                <span data-i18n="edu.c2">Programmazione Sicura (CTF)</span>
+                <span data-i18n="edu.c3">Sicurezza dei Dati</span>
+                <span data-i18n="edu.c4">Crittografia Moderna</span>
+                <span>Internet of Things</span>
+                <span data-i18n="edu.c5">Affidabilità dei Sistemi</span>
+                <span data-i18n="edu.c6">Programmazione Concorrente su Cloud</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <div>
+                  <h3 data-i18n="edu.bscTitle">Laurea Triennale in Informatica</h3>
+                  <p class="company" data-i18n="edu.unisa">Università degli Studi di Salerno, Italia</p>
+                </div>
+                <div class="badge-stack">
+                  <span class="date-badge">09/2020 – 12/2023</span>
+                  <span class="grade-badge">97/110</span>
+                </div>
+              </div>
+              <p class="thesis-line">
+                <strong data-i18n="edu.thesisLabel">Tesi:</strong>
+                <em>Social Network Analysis for an eJustice tool: CrimeMiner Individual Environmental Tapping</em>
+              </p>
+              <p class="muted" data-i18n="edu.bscDesc">
+                Programmazione in C e Java, progettazione e gestione di database SQL, sviluppo web, reti di calcolatori, sistemi operativi, hardware e sviluppo Android.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <div>
+                  <h3 data-i18n="edu.hsTitle">Diploma di Scuola Superiore</h3>
+                  <p class="company">I.T.E.E. Ettore Majorana</p>
+                </div>
+                <span class="date-badge">09/2015 – 06/2020</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="skills.kicker">Stack tecnico</span>
+          <h2 class="section-title" data-i18n="skills.title">Competenze &amp; Strumenti</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3 data-i18n="skills.secTitle">Sicurezza &amp; Reti</h3>
+            <ul class="skill-list">
+              <li><span>MITRE ATT&amp;CK</span><span class="level">Framework</span></li>
+              <li><span>Standard CVE &amp; NVD</span><span class="level">Vuln Intel</span></li>
+              <li><span>Attack Graphs</span><span class="level" data-i18n="skills.thesis">Ricerca / Tesi</span></li>
+              <li><span>Cisco FTD &amp; FMC</span><span class="level">Production</span></li>
+              <li><span>Proofpoint Antispam</span><span class="level">Production</span></li>
+            </ul>
+          </div>
+
+          <div class="card skill-card">
+            <h3 data-i18n="skills.progTitle">Programmazione &amp; Database</h3>
+            <ul class="skill-list">
+              <li><span>Python, Java, C</span><span class="level level-strong" data-i18n="skills.adv">Avanzato</span></li>
+              <li><span>SQL, MongoDB, Android</span><span class="level" data-i18n="skills.inter">Intermedio</span></li>
+              <li><span>iOS (CloudKit, HealthKit, StoreKit 2)</span><span class="level">App Dev</span></li>
+              <li><span>HTML &amp; CSS</span><span class="level" data-i18n="skills.base">Base</span></li>
+            </ul>
+          </div>
+
+          <div class="card skill-card">
+            <h3 data-i18n="skills.toolsTitle">Piattaforme &amp; Lingue</h3>
+            <ul class="skill-list">
+              <li><span>ServiceNow, Jira, HDA, OTRS</span><span class="level">ITSM / SOC</span></li>
+              <li><span>Neo4j, Django, Git, CLI</span><span class="level">Dev &amp; Ops</span></li>
+              <li><span data-i18n="skills.langIt">Italiano</span><span class="level level-strong" data-i18n="skills.native">Madrelingua</span></li>
+              <li><span data-i18n="skills.langEn">Inglese</span><span class="level">B2</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV DOWNLOAD & CONTACT -->
+    <section class="section section-alt" id="cv-download">
+      <div class="container">
+        <div class="cta-banner card" id="contact">
+          <div class="cta-copy">
+            <span class="section-kicker" data-i18n="contact.kicker">Curriculum &amp; Contatti</span>
+            <h2 data-i18n="contact.title">Scarica il CV o mettiamoci in contatto</h2>
+            <p data-i18n="contact.desc">
+              Aperto a opportunità in ambito Cybersecurity, Network Security, OT Security e protezione delle infrastrutture critiche. Puoi scaricare il mio CV aggiornato in italiano o inglese oppure scrivermi direttamente.
+            </p>
+
+            <div class="cv-buttons">
+              <a href="cv/Mirko-Vitale-CV-IT.pdf" download class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="contact.dlIt">Scarica CV Italiano (PDF)</span>
+              </a>
+              <a href="cv/Mirko-Vitale-CV-EN.pdf" download class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="contact.dlEn">Download English CV (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a href="mailto:vitale.mirko1704@gmail.com" class="contact-value">vitale.mirko1704@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="vitale.mirko1704@gmail.com" data-i18n="contact.copy">Copia</button>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/mirko-vitale-a16718292/" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/mirko-vitale-a16718292</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/Vitale01" target="_blank" rel="noopener noreferrer" class="contact-value">github.com/Vitale01</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="contact.locLabel">Base</span>
+              <span class="contact-value" data-i18n="contact.locVal">Italia (Milano / Salerno)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2027</span> Mirko Vitale. <span data-i18n="footer.rights">Tutti i diritti riservati.</span></p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/mirko-vitale-a16718292/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Vitale01" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://apps.apple.com/it/app/morpis/id6802471794" target="_blank" rel="noopener noreferrer">Morpis</a>
+        <a href="https://apps.apple.com/it/app/bado/id6820117978" target="_blank" rel="noopener noreferrer">Bado</a>
+        <a href="mailto:vitale.mirko1704@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="App Screenshot Preview">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <img src="" alt="" id="lightbox-img" />
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
